@@ -65,3 +65,51 @@ body {
     background: #f9fafb;
     border-radius: 8px;
 }
+
+.transfer-section {
+    margin-top: 25px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.transfer-form {
+    max-width: 500px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group select,
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.transfer-form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #1e3a5f;
+    color: white;
+}
+
+.transfer-form button:hover {
+    opacity: 0.9;
+}
+
+#transfer-message {
+    margin-top: 15px;
+    font-weight: bold;
+}
