@@ -31,6 +31,37 @@ body {
     max-width: 1000px;
     margin: 30px auto;
     padding: 25px;
+}
+
+.dashboard-header {
+    margin-bottom: 25px;
+}
+
+.accounts-section {
     background: white;
+    padding: 25px;
     border-radius: 10px;
+}
+
+.account-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.account-card {
+    padding: 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.account-card h3 {
+    margin-top: 0;
+}
+
+.empty-message {
+    padding: 20px;
+    background: #f9fafb;
+    border-radius: 8px;
 }
